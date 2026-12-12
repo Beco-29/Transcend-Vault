@@ -5,10 +5,10 @@ My Obsidian vault for **Project Transcend**, my program to become a Forward Depl
 This vault starts nearly empty on purpose. Its structure grows as I learn.
 
 ## How I work
-- **Fleeting notes** go in `00-Fleeting/`: quick, rough captures while reading, watching or working. Get the thought down; don't polish it.
-- **Within a day or two**, turn each fleeting note into a proper note in my own words (one idea per note, with a title that states the idea), link it to related notes and say why they're related, or delete it.
+- **I learn on paper first.** While reading, watching or building, I take handwritten notes.
+- **Then I curate.** Within a day or two I turn the handwritten notes into proper notes here, in my own words: one idea per note, a title that states the idea, and links to related notes saying why they're related.
 - The program plan lives in the roadmap workbook outside this repo (`Project_Transcend_FDS_Roadmap.xlsx`). Where it helps, tag notes with the roadmap ID (e.g. `A2.03`).
-- I commit and push to GitHub myself.
+- Changes are committed and pushed to GitHub automatically every night at midnight ("New Additions"). I can also push by hand with `Push Vault.command`.
 
 ## Weekly review with Claude
 Each week Claude reads what I've pushed to this repo, without changing anything in it, and sends me in chat:
